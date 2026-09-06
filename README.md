@@ -46,7 +46,7 @@ All of this happens **autonomously** — no human intervention required.
 |---|---|
 | 🚀 **Live Dashboard** | https://rift-cicd-agent.vercel.app |
 | 🎥 **Demo Video** | https://drive.google.com/file/d/1JdcVOh2mgPWFWZ_vDF6DqW21qD4FyDOK/view?usp=sharing |
-| 💻 **GitHub Repo** | https://github.com/yashdhudat/rift-cicd-agent |
+| 💻 **GitHub Repo** | [https://github.com/yashdhudat/rift-cicd-agent](https://github.com/abhinay2699/cicd-deploiment-agent) |
 
 ---
 
